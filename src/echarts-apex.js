@@ -1,5 +1,5 @@
 /*
- * Apache ECharts region plug-in for Oracle APEX (TechRevX, www.techrevx.com)
+ * Apache ECharts region plug-in for Oracle APEX (Aamir Sohail)
  *
  * techrevx.echarts.init( regionId, advancedOptions, initFunction, customTheme ) is called once per region by
  * the plug-in's render procedure. It reads the attribute values and the first data set from the JSON block

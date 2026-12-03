@@ -1,4 +1,4 @@
--- Apache ECharts region plug-in (TechRevX, www.techrevx.com)
+-- Apache ECharts region plug-in (Aamir Sohail)
 -- render: writes the chart container and a JSON block with the attribute values and the first data set,
 --         then calls techrevx.echarts.init (echarts-apex.js) with the Advanced Options, the
 --         Initialization JavaScript Function and the Custom Theme as JavaScript.
